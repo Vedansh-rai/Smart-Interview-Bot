@@ -1,0 +1,19 @@
+# Interview Preparation Bot - Requirements
+# 
+# This project uses only Python standard library, so no external packages are required!
+# Python 3.7+ is recommended
+#
+# Optional: For enhanced features, you may want to install:
+# - requests (for more robust HTTP requests)
+# - beautifulsoup4 (for better HTML parsing)
+# - python-dotenv (for .env file loading)
+#
+# To install optional packages:
+# pip install -r requirements.txt
+#
+# But they are NOT required - the bot works with standard library only!
+
+# Optional enhancements (not required)
+# requests>=2.28.0
+# beautifulsoup4>=4.11.0
+# python-dotenv>=0.19.0
